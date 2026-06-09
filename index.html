@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TheNicoleT Roulette</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="topbar">
+      <div class="title">
+        <span class="title-nicole">TheNicoleT</span>
+        <span class="title-roulette"> Roulette 🎡</span>
+      </div>
+      <div class="hud">
+        <div class="badge" id="lastResult">Ready to spin!</div>
+        <button class="btn mini" id="togglePanelBtn">Show Customize</button>
+        <button class="btn mini" id="soundBtn">Sound: On</button>
+        <button class="btn spin" id="spinBtn">🎰 Spin!</button>
+      </div>
+    </div>
+    <div class="main">
+      <div class="panel hidden" id="panel">
+        <h2>🎨 Customize Zones</h2>
+        <p>Edit the label and color for each zone. Add or remove zones freely!</p>
+        <div id="zonesUI"></div>
+        <button class="btn add-zone-btn" id="addZoneBtn">+ Add Zone</button>
+        <div class="footerhint">Zones are evenly distributed around the wheel. Click spin to send it flying!</div>
+      </div>
+      <div class="gamewrap">
+        <div class="wheel-scene">
+          <div class="wheel-container">
+            <canvas id="wheelCanvas" width="520" height="520"></canvas>
+            <div class="pointer">▼</div>
+          </div>
+        </div>
+        <div id="resultOverlay" class="result-overlay hidden">
+          <div id="resultText" class="result-text">
+            <span class="res-name" id="resName"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
